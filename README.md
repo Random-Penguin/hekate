@@ -1,3 +1,5 @@
+## Archived, moved to [Codeberg](https://codeberg.org/RandomPenguin/hekate)
+
 # What this repo changes:
 
 Adds a new config option for your `hekate_ipl.ini` named `contents`
